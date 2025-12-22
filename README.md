@@ -1,4 +1,2 @@
 # Comclasslast
-Comclassroomop
- how are you doing?
- this is cool
+this community is so cool.
